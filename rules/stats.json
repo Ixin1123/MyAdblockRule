@@ -5,19 +5,19 @@
     {
       "url": "https://raw.githubusercontent.com/damengzhu/abpmerge/refs/heads/main/abpmerge.txt",
       "format": "abp",
-      "sha256": "a9f45dc8b6a24ce7cf8136970b5bf9e2c289dc5c587482f8c6f31ecb8f76e45f",
-      "unique_blocked": 61597,
+      "sha256": "c929fd2057b7e5fe3d7368ca2b8cf82ce8945e12df0d34bf64dca6baa7e2899c",
+      "unique_blocked": 61740,
       "unique_allowed": 1353,
       "counts": {
         "badfilter_directives": 11,
-        "block_rules": 61597,
+        "block_rules": 61740,
         "comments_blank_headers": 5412,
         "conservative_exceptions": 1793,
-        "cosmetic_skipped": 12270,
+        "cosmetic_skipped": 12271,
         "disabled_rules": 3,
-        "lines": 99436,
+        "lines": 99586,
         "unresolved_exceptions": 237,
-        "unsupported_skipped": 18113
+        "unsupported_skipped": 18119
       }
     },
     {
@@ -35,5 +35,5 @@
     }
   ],
   "removed_by_upstream_exceptions": 1701,
-  "output_domains": 60693
+  "output_domains": 60836
 }
