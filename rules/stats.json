@@ -5,35 +5,35 @@
     {
       "url": "https://raw.githubusercontent.com/damengzhu/abpmerge/refs/heads/main/abpmerge.txt",
       "format": "abp",
-      "sha256": "54a737f06c8e280c2b3b657f356571f2dc7bd64055f3b54d934f60d75b1ed41e",
-      "unique_blocked": 64834,
+      "sha256": "0875813b2327ed4109a9df765ba62709135aaf94d3e80cb834cb65994f541e3c",
+      "unique_blocked": 65292,
       "unique_allowed": 1355,
       "counts": {
         "badfilter_directives": 11,
-        "block_rules": 64834,
+        "block_rules": 65292,
         "comments_blank_headers": 5404,
         "conservative_exceptions": 1795,
         "cosmetic_skipped": 12283,
         "disabled_rules": 3,
-        "lines": 102686,
+        "lines": 103145,
         "unresolved_exceptions": 237,
-        "unsupported_skipped": 18119
+        "unsupported_skipped": 18120
       }
     },
     {
       "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt",
       "format": "hosts",
-      "sha256": "c49616e3f33bdb320014738d13a50e74422b2fe882c84cd1da6007067167c271",
-      "unique_blocked": 991,
+      "sha256": "578dc17c4c5fb53461d8e31a57ac32c6094a69aea7e20062905a31f893c1c459",
+      "unique_blocked": 1009,
       "unique_allowed": 0,
       "counts": {
-        "block_rules": 1982,
+        "block_rules": 2018,
         "comments_blank_headers": 13,
-        "lines": 1997,
+        "lines": 2033,
         "unsupported_skipped": 2
       }
     }
   ],
-  "removed_by_upstream_exceptions": 1708,
-  "output_domains": 63937
+  "removed_by_upstream_exceptions": 1724,
+  "output_domains": 64397
 }
